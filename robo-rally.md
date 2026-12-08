@@ -22,11 +22,16 @@ What is one thing you can do now that you could not do before this project? Bein
 
 Part 3: Race Day
 
-What was the result? Include times, scores, or finishing positions for both teams if you have them.
-Did your robot perform the way you expected? Compare what you predicted in testing with what actually happened.
+What was the result? Include times, scores, or finishing positions for both teams if you have them. 14 seconds around our track having a good time and being able to finish first or second all thee time
+
+Did your robot perform the way you expected? Compare what you predicted in testing with what actually happened. it did with having many tweaks to it to make the robot the fastest and easy to turn more
+
 If something went wrong, what was the cause? Be specific about whether it was the design, the code, a mechanical failure, driver error, or something else, and how you know.
+
 If something went right, what design or programming choice made the difference?
+
 What did you notice about the other team's robot? Name one thing they did better than you, and one thing you did better than them.
+
 Did the competition conditions (the field surface, other robots, the pressure of racing) change how your robot behaved compared with testing?
 
 Part 4: What You Would Improve
