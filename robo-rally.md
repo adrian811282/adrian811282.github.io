@@ -1,21 +1,24 @@
 Part 1: The Build Process
 
-What was the goal of Robo Rally, and what did your team decide mattered most for your robot (speed, accuracy, reliability, something else)? Why?
-Describe your robot's design. What drivetrain, wheels, sensors, and attachments did you use, and why did you choose them over other options?
-Describe your programming approach. What did your code do, and how did you decide on it (for example, driver control, autonomous, or a mix)?
-Did your design change as you built it? Describe at least one change you made and what caused it.
-What was the biggest problem you ran into while building or programming, and how did you solve it? How many tries did it take?
-How did you test your robot before race day? What did your tests tell you?
+What was the goal of Robo Rally, and what did your team decide mattered most for your robot (speed, accuracy, reliability, something else)? Why? the goal was to be able make a robot that was be able to deal with everything. Reliability was a big part because we need a robot to be able take any hit that happens so we know if it gets hit were ok.
+
+Describe your robot's design. What drivetrain, wheels, sensors, and attachments did you use, and why did you choose them over other options? It was all metal expect one bar that holds the battery being strong with the traction wheel and a spinning to turn way better
+
+Describe your programming approach. What did your code do, and how did you decide on it (for example, driver control, autonomous, or a mix)? we changed the sensitivity for the when to turn fastger becouse of how slow it was in the first place of the turn
+
+Did your design change as you built it? Describe at least one change you made and what caused it.yes so that we can improve little things as we go to make it better
+
+How did you test your robot before race day? What did your tests tell you we ran the robot test runs on little turning and how fast we can hit top speed 
 
 Part 2: What You Learned
 
+What did you learn about building and design? Point to a specific concept, such as gear ratios, center of gravity, friction, traction, or structural strength, and explain how it showed up in your robot.the center of robot was a lil chalging to push it more to the back middle so that the tires have more weight and that they can get a better grip on the floor
 
-What did you learn about building and design? Point to a specific concept, such as gear ratios, center of gravity, friction, traction, or structural strength, and explain how it showed up in your robot.
-What did you learn about programming? Point to a specific skill, such as loops, conditionals, sensor feedback, or motor control, and explain how you used it.
-What did you learn about troubleshooting? Describe how you figured out what was wrong when your robot did not do what you expected.
-What is one thing you can do now that you could not do before this project?
-What surprised you? Describe something that did not work the way you predicted, and what you learned from it.
+What did you learn about programming? Point to a specific skill, such as loops, conditionals, sensor feedback, or motor control, and explain how you used it. Sensor was a lot of help being able to detect things fasteer then a person can see and have a faster reaction
 
+What did you learn about troubleshooting? Describe how you figured out what was wrong when your robot did not do what you expected. having to test a lot of things being able to narrow down to the problem doing many things to help it and do it
+
+What is one thing you can do now that you could not do before this project? Being able to build things from little objects and things that we can do.
 
 Part 3: Race Day
 
